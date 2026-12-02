@@ -7,8 +7,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\..\LipLip.Domain\LipLip.Domain.csproj" />
+  <ItemGroup> 
+    <ProjectReference Include="..\LipLip.Domain\LipLip.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>

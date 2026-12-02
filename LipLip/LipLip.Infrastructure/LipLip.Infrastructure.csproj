@@ -18,7 +18,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\LipLip.Domain\LipLip.Domain.csproj" />
+    <ProjectReference Include="..\LipLip.Domain\LipLip.Domain.csproj" />
     <ProjectReference Include="..\LipLip.Application\LipLip.Application.csproj" />
   </ItemGroup>
 
