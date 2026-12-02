@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LipLip.API/LipLip.API.csproj" />
+  <Project Path="LipLip.Application/LipLip.Application.csproj" Id="7a6c24f9-235c-41fb-9236-5251a8da6ef1" />
+  <Project Path="LipLip.Domain/LipLip.Domain.csproj" />
+  <Project Path="LipLip.Infrastructure/LipLip.Infrastructure.csproj" Id="0b397570-b39b-4823-9b1d-c9dae0f592b7" />
+</Solution>
